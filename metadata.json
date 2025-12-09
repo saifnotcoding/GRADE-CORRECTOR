@@ -1,0 +1,7 @@
+{
+  "name": "GradeSnap AI",
+  "description": "Premium AI-powered optical mark recognition (OMR) grading system. Scans answer sheets, grades them against a key, and tracks student performance over time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
